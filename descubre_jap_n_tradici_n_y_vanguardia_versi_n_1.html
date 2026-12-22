@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Descubre Japón: Tradición y Vanguardia — Versión 1</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            indigoJapan: {
+              900: '#141E3C',
+              800: '#1E2D5B',
+              700: '#283C7A',
+              50: '#EEF2FF',
+            },
+            coral: {
+              DEFAULT: '#F97316',
+              hover: '#EA580C',
+              light: '#FFF7ED',
+            },
+            gold: {
+              DEFAULT: '#EAB308',
+              light: '#FEFCE8',
+            }
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-white text-slate-800 font-sans antialiased selection:bg-indigoJapan-800 selection:text-white">
+
+  <!-- NAVEGACIÓN SUPERIOR -->
+  <header class="sticky top-0 z-50 bg-indigoJapan-900/95 backdrop-blur-md text-white border-b border-white/10 shadow-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+        <!-- Logotipo / Título -->
+        <a href="#presentacion" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-amber-400 to-orange-500 text-indigoJapan-900 flex items-center justify-center font-extrabold text-lg shadow-sm group-hover:scale-105 transition-transform">
+            JP
+          </div>
+          <div>
+            <span class="font-bold text-base sm:text-lg tracking-tight block leading-none">Descubre Japón</span>
+            <span class="text-xs text-amber-300 font-medium">Tradición y Vanguardia</span>
+          </div>
+        </a>
+
+        <!-- Menú de navegación escritorio (5 secciones) -->
+        <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-200">
+          <a href="#presentacion" class="hover:text-amber-300 transition-colors">Destino</a>
+          <a href="#lugares" class="hover:text-amber-300 transition-colors">Lugares de interés</a>
+          <a href="#gastronomia" class="hover:text-amber-300 transition-colors">Gastronomía</a>
+          <a href="#cultura" class="hover:text-amber-300 transition-colors">Cultura</a>
+          <a href="#practica" class="hover:text-amber-300 transition-colors">Información práctica</a>
+        </nav>
+
+        <!-- Botón CTA + botón móvil -->
+        <div class="flex items-center gap-3">
+          <a href="#lugares" class="hidden sm:inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-coral hover:bg-coral-hover text-white text-sm font-semibold shadow-sm transition-all">
+            Explorar destino
+          </a>
+          <button id="menu-toggle" type="button" aria-label="Abrir menú" class="md:hidden p-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white focus:outline-none">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Menú móvil desplegable -->
+    <div id="mobile-nav" class="hidden md:hidden bg-indigoJapan-800 border-t border-white/10 px-4 pt-3 pb-5 space-y-2">
+      <a href="#presentacion" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-medium text-white hover:bg-white/10">1. Presentación del destino</a>
+      <a href="#lugares" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-medium text-white hover:bg-white/10">2. Lugares de interés</a>
+      <a href="#gastronomia" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-medium text-white hover:bg-white/10">3. Gastronomía japonesa</a>
+      <a href="#cultura" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-medium text-white hover:bg-white/10">4. Cultura y tradiciones</a>
+      <a href="#practica" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-medium text-white hover:bg-white/10">5. Información práctica</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- SECCIÓN 1: HERO Y PRESENTACIÓN DEL DESTINO -->
+    <section id="presentacion" class="relative bg-indigoJapan-900 text-white overflow-hidden">
+      <!-- Imagen de fondo -->
+      <div class="absolute inset-0">
+        <img
+          src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1920&q=85"
+          onerror="this.onerror=null;this.src='https://placehold.co/1920x950/141E3C/FFFFFF?text=Descubre+Japon:+Tradicion+y+Vanguardia';"
+          alt="Pagoda tradicional japonesa con vistas al Monte Fuji"
+          class="w-full h-full object-cover opacity-45"
+        />
+        <div class="absolute inset-0 bg-gradient-to-br from-indigoJapan-900/90 via-indigoJapan-900/75 to-indigoJapan-800/60"></div>
+      </div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28 lg:py-32">
+        <div class="grid lg:grid-cols-12 gap-12 items-center">
+          <!-- Columna principal Hero -->
+          <div class="lg:col-span-7 space-y-6">
+            <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-400/20 border border-amber-300/40 text-amber-300 text-xs sm:text-sm font-semibold">
+              Asia Oriental · Archipiélago del Pacífico
+            </span>
+
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+              Descubre Japón: <span class="text-amber-400">Tradición</span> y <span class="text-orange-400">Vanguardia</span>
+            </h1>
+
+            <p class="text-base sm:text-lg text-slate-200 leading-relaxed max-w-2xl">
+              Situado en <strong>Asia Oriental</strong>, Japón es un archipiélago fascinante donde la historia milenaria y el futuro más innovador laten al mismo ritmo. En un solo viaje podrás meditar en templos centenarios rodeados de bosques sagrados y sumergirte horas después en metrópolis vibrantes iluminadas por neones y trenes de alta velocidad.
+            </p>
+
+            <div class="pt-2 flex flex-col sm:flex-row gap-4">
+              <a href="#lugares" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-coral hover:bg-coral-hover text-white font-bold text-base shadow-lg shadow-orange-950/30 transition-all">
+                Comenzar el recorrido
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                </svg>
+              </a>
+              <a href="#practica" class="inline-flex items-center justify-center px-7 py-4 rounded-xl bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/25 text-white font-semibold text-base transition-all">
+                Consejos para viajar
+              </a>
+            </div>
+          </div>
+
+          <!-- Tarjeta de presentación del destino -->
+          <div class="lg:col-span-5">
+            <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl p-7 sm:p-8 shadow-2xl space-y-5">
+              <div class="flex items-center gap-3">
+                <span class="w-10 h-10 rounded-xl bg-amber-400 text-indigoJapan-900 flex items-center justify-center font-bold">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  </svg>
+                </span>
+                <div>
+                  <h2 class="text-lg font-bold text-white">Un destino de contrastes únicos</h2>
+                  <p class="text-xs text-amber-300">Ubicación: Asia Oriental (Océano Pacífico)</p>
+                </div>
+              </div>
+
+              <p class="text-sm sm:text-base text-slate-200 leading-relaxed">
+                Desde la serenidad espiritual de Kioto y los paisajes volcánicos del Monte Fuji hasta la energía eléctrica de Tokio, Japón cautiva por su hospitalidad, seguridad y respeto por cada detalle.
+              </p>
+
+              <div class="grid grid-cols-2 gap-3 pt-2">
+                <div class="p-3.5 rounded-2xl bg-indigoJapan-900/60 border border-white/10">
+                  <p class="text-xs text-amber-300 font-semibold uppercase">Tradición</p>
+                  <p class="text-sm font-medium text-white mt-1">Templos zen, jardines y santuarios milenarios</p>
+                </div>
+                <div class="p-3.5 rounded-2xl bg-indigoJapan-900/60 border border-white/10">
+                  <p class="text-xs text-orange-300 font-semibold uppercase">Vanguardia</p>
+                  <p class="text-sm font-medium text-white mt-1">Arquitectura futurista y trenes bala</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 2: LUGARES DE INTERÉS (Cuadrícula de 4 tarjetas) -->
+    <section id="lugares" class="py-20 sm:py-24 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14">
+          <span class="inline-block px-3.5 py-1 rounded-full bg-indigoJapan-50 text-indigoJapan-800 text-xs font-bold uppercase tracking-wider mb-3">
+            Maravillas de Japón
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-indigoJapan-900">
+            Lugares de interés imprescindibles
+          </h2>
+          <p class="mt-4 text-base sm:text-lg text-slate-600">
+            Cuatro escenarios icónicos que resumen la belleza natural, la historia imperial y la vibrante vida urbana del país.
+          </p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-7">
+          <!-- Tarjeta 1: Monte Fuji -->
+          <article class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-slate-200/80 transition-all duration-300 flex flex-col">
+            <div class="relative h-52 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1570459027562-4a916cc6113f?auto=format&fit=crop&w=900&q=85"
+                onerror="this.onerror=null;this.src='https://placehold.co/900x600/1E2D5B/FFFFFF?text=Monte+Fuji';"
+                alt="Monte Fuji nevado reflejado en un lago japonés"
+                class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+              />
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-indigoJapan-900/90 text-amber-300 text-xs font-bold">
+                Naturaleza Sagrada
+              </span>
+            </div>
+            <div class="p-6 flex-1 flex flex-col">
+              <h3 class="text-xl font-bold text-indigoJapan-900">Monte Fuji</h3>
+              <p class="mt-2.5 text-sm text-slate-600 leading-relaxed flex-1">
+                Con 3.776 metros de altura, este majestuoso volcán de silueta perfecta es el símbolo espiritual y artístico de Japón. Admirarlo al amanecer desde los lagos que lo rodean es una estampa inolvidable.
+              </p>
+            </div>
+          </article>
+
+          <!-- Tarjeta 2: Pabellón Dorado Kinkaku-ji -->
+          <article class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-slate-200/80 transition-all duration-300 flex flex-col">
+            <div class="relative h-52 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1545569341-9eb8b30979d9?auto=format&fit=crop&w=900&q=85"
+                onerror="this.onerror=null;this.src='https://placehold.co/900x600/1E2D5B/FFFFFF?text=Kinkaku-ji+Kioto';"
+                alt="Pabellón Dorado Kinkaku-ji en Kioto"
+                class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+              />
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-indigoJapan-900/90 text-amber-300 text-xs font-bold">
+                Kioto
+              </span>
+            </div>
+            <div class="p-6 flex-1 flex flex-col">
+              <h3 class="text-xl font-bold text-indigoJapan-900">Pabellón Dorado Kinkaku-ji</h3>
+              <p class="mt-2.5 text-sm text-slate-600 leading-relaxed flex-1">
+                En el corazón de Kioto, este templo zen recubierto de auténtico pan de oro brilla sobre las aguas tranquilas de su estanque espejo, enmarcado por jardines tradicionales perfectamente cuidados.
+              </p>
+            </div>
+          </article>
+
+          <!-- Tarjeta 3: Cruce de Shibuya -->
+          <article class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-slate-200/80 transition-all duration-300 flex flex-col">
+            <div class="relative h-52 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1503899036084-c55cdd92da26?auto=format&fit=crop&w=900&q=85"
+                onerror="this.onerror=null;this.src='https://placehold.co/900x600/1E2D5B/FFFFFF?text=Cruce+de+Shibuya+Tokio';"
+                alt="Cruce peatonal de Shibuya iluminado en Tokio"
+                class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+              />
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-coral text-white text-xs font-bold">
+                Tokio
+              </span>
+            </div>
+            <div class="p-6 flex-1 flex flex-col">
+              <h3 class="text-xl font-bold text-indigoJapan-900">Cruce de Shibuya</h3>
+              <p class="mt-2.5 text-sm text-slate-600 leading-relaxed flex-1">
+                El paso de peatones más famoso del mundo representa la energía moderna de Tokio: miles de personas cruzan en armonía rodeadas de pantallas luminosas, rascacielos y tiendas de última tendencia.
+              </p>
+            </div>
+          </article>
+
+          <!-- Tarjeta 4: Santuario Fushimi Inari -->
+          <article class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-slate-200/80 transition-all duration-300 flex flex-col">
+            <div class="relative h-52 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1478436127897-769e1b3f0f36?auto=format&fit=crop&w=900&q=85"
+                onerror="this.onerror=null;this.src='https://placehold.co/900x600/1E2D5B/FFFFFF?text=Santuario+Fushimi+Inari';"
+                alt="Túnel de arcos torii en el santuario Fushimi Inari"
+                class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+              />
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-indigoJapan-900/90 text-amber-300 text-xs font-bold">
+                Kioto
+              </span>
+            </div>
+            <div class="p-6 flex-1 flex flex-col">
+              <h3 class="text-xl font-bold text-indigoJapan-900">Santuario Fushimi Inari</h3>
+              <p class="mt-2.5 text-sm text-slate-600 leading-relaxed flex-1">
+                Caminar bajo sus miles de arcos torii anaranjados y bermellones que ascienden por la montaña sagrada de Kioto ofrece una atmósfera mística e inolvidable a cualquier hora del día.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 3: GASTRONOMÍA JAPONESA -->
+    <section id="gastronomia" class="py-20 sm:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14">
+          <span class="inline-block px-3.5 py-1 rounded-full bg-coral-light text-coral text-xs font-bold uppercase tracking-wider mb-3">
+            Sabores Auténticos
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-indigoJapan-900">
+            Gastronomía japonesa para el viajero
+          </h2>
+          <p class="mt-4 text-base sm:text-lg text-slate-600">
+            Una cocina reconocida mundialmente por su frescura, presentación cuidada y equilibrio de sabores en cada bocado.
+          </p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-7">
+          <!-- Plato 1: Sushi artesanal -->
+          <div class="rounded-2xl bg-slate-50 border border-slate-200/80 overflow-hidden hover:border-amber-400 transition-all flex flex-col">
+            <div class="h-48 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=800&q=85"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x500/141E3C/FFFFFF?text=Sushi+Artesanal';"
+                alt="Sushi artesanal japonés"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div class="p-6 flex-1">
+              <h3 class="text-lg font-bold text-indigoJapan-900">Sushi artesanal</h3>
+              <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+                Un arte culinario basado en la máxima frescura del pescado y la textura perfecta del arroz avinagrado, preparado al momento por maestros especializados.
+              </p>
+            </div>
+          </div>
+
+          <!-- Plato 2: Ramen tonkotsu -->
+          <div class="rounded-2xl bg-slate-50 border border-slate-200/80 overflow-hidden hover:border-amber-400 transition-all flex flex-col">
+            <div class="h-48 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=800&q=85"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x500/141E3C/FFFFFF?text=Ramen+Tonkotsu';"
+                alt="Cuenco de ramen tonkotsu"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div class="p-6 flex-1">
+              <h3 class="text-lg font-bold text-indigoJapan-900">Ramen tonkotsu</h3>
+              <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+                Reconfortante sopa de fideos servida en un caldo cremoso y lleno de sabor cocinado durante horas, ideal para reponer fuerzas tras un día de turismo.
+              </p>
+            </div>
+          </div>
+
+          <!-- Plato 3: Okonomiyaki -->
+          <div class="rounded-2xl bg-slate-50 border border-slate-200/80 overflow-hidden hover:border-amber-400 transition-all flex flex-col">
+            <div class="h-48 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1617093727343-374698b1b08d?auto=format&fit=crop&w=800&q=85"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x500/141E3C/FFFFFF?text=Okonomiyaki';"
+                alt="Okonomiyaki cocinado a la plancha"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div class="p-6 flex-1">
+              <h3 class="text-lg font-bold text-indigoJapan-900">Okonomiyaki</h3>
+              <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+                Sabrosa torta salada cocinada a la plancha frente al comensal y coronada con salsas dulces y saladas, todo un clásico de la cocina popular de Osaka.
+              </p>
+            </div>
+          </div>
+
+          <!-- Plato 4: Takoyaki -->
+          <div class="rounded-2xl bg-slate-50 border border-slate-200/80 overflow-hidden hover:border-amber-400 transition-all flex flex-col">
+            <div class="h-48 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1519624014191-508652cbd7b5?auto=format&fit=crop&w=800&q=85"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x500/141E3C/FFFFFF?text=Takoyaki';"
+                alt="Bolitas de takoyaki recién hechas"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div class="p-6 flex-1">
+              <h3 class="text-lg font-bold text-indigoJapan-900">Takoyaki</h3>
+              <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+                Crujientes por fuera y tiernas por dentro, estas populares bolitas rellenas de pulpo son la estrella indiscutible de los puestos callejeros nocturnos.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 4: CULTURA Y TRADICIONES -->
+    <section id="cultura" class="py-20 sm:py-24 bg-indigoJapan-900 text-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14">
+          <span class="inline-block px-3.5 py-1 rounded-full bg-amber-400/20 text-amber-300 text-xs font-bold uppercase tracking-wider mb-3">
+            Herencia Cultural
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white">
+            Cultura y tradiciones milenarias
+          </h2>
+          <p class="mt-4 text-base sm:text-lg text-slate-300">
+            Costumbres ancestrales que celebran las estaciones del año, la hospitalidad y el espíritu festivo de sus comunidades.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <!-- Bloque 1: Hanami -->
+          <div class="rounded-3xl bg-indigoJapan-800/80 border border-white/10 p-8 hover:border-amber-400/50 transition-all">
+            <div class="w-12 h-12 rounded-2xl bg-amber-400/20 text-amber-300 flex items-center justify-center mb-6">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3c2.5 3.5 5 5.5 8 6-2 3-4.5 4.5-8 4.5S6 12 4 9c3-.5 5.5-2.5 8-6z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 13.5V21" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-white">La floración del cerezo (Hanami)</h3>
+            <p class="mt-3 text-sm sm:text-base text-slate-300 leading-relaxed">
+              Cada primavera, parques y riberas se tiñen de blanco y rosa con los cerezos en flor. Los japoneses celebran el <span class="italic text-amber-300">Hanami</span> reuniéndose bajo los árboles para admirar la belleza fugaz de la naturaleza.
+            </p>
+          </div>
+
+          <!-- Bloque 2: Ceremonia del té -->
+          <div class="rounded-3xl bg-indigoJapan-800/80 border border-white/10 p-8 hover:border-amber-400/50 transition-all">
+            <div class="w-12 h-12 rounded-2xl bg-amber-400/20 text-amber-300 flex items-center justify-center mb-6">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 10h14a1 1 0 011 1v2a7 7 0 01-7 7h-2a7 7 0 01-7-7v-2a1 1 0 011-1z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5c0 1.5 1 2 1 3M14 5c0 1.5 1 2 1 3" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-white">La ceremonia del té</h3>
+            <p class="mt-3 text-sm sm:text-base text-slate-300 leading-relaxed">
+              Un ritual pausado y lleno de simbolismo en torno al té verde matcha. Cada movimiento refleja respeto, serenidad y atención plena, convirtiendo una simple taza en una experiencia espiritual.
+            </p>
+          </div>
+
+          <!-- Bloque 3: Festivales Matsuri -->
+          <div class="rounded-3xl bg-indigoJapan-800/80 border border-white/10 p-8 hover:border-amber-400/50 transition-all">
+            <div class="w-12 h-12 rounded-2xl bg-amber-400/20 text-amber-300 flex items-center justify-center mb-6">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 2v3M8 5h8l2 5v6l-2 3H8l-2-3v-6l2-5zM12 19v3" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-white">Los festivales tradicionales Matsuri</h3>
+            <p class="mt-3 text-sm sm:text-base text-slate-300 leading-relaxed">
+              Celebraciones llenas de color, música de tambores taiko, farolillos iluminados y desfiles tradicionales que llenan de alegría las calles de ciudades y pueblos durante todo el año.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 5: INFORMACIÓN PRÁCTICA PARA VIAJEROS -->
+    <section id="practica" class="py-20 sm:py-24 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14">
+          <span class="inline-block px-3.5 py-1 rounded-full bg-indigoJapan-50 text-indigoJapan-800 text-xs font-bold uppercase tracking-wider mb-3">
+            Guía del Viajero
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-indigoJapan-900">
+            Información práctica para organizar tu viaje
+          </h2>
+          <p class="mt-4 text-base sm:text-lg text-slate-600">
+            Consejos esenciales para planificar tus fechas, gestionar tu dinero y desplazarte con total comodidad por el país.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <!-- Consejo 1: Mejor época -->
+          <div class="bg-white rounded-3xl p-8 border border-slate-200/80 shadow-sm">
+            <div class="w-12 h-12 rounded-2xl bg-coral-light text-coral flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-indigoJapan-900">Mejor época para viajar</h3>
+            <p class="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed">
+              <strong>Primavera (marzo a mayo)</strong> y <strong>otoño (septiembre a noviembre)</strong> son los momentos más recomendables: disfrutarás de temperaturas agradables, cielos despejados y paisajes espectaculares con cerezos en flor o bosques rojizos.
+            </p>
+          </div>
+
+          <!-- Consejo 2: Moneda oficial -->
+          <div class="bg-white rounded-3xl p-8 border border-slate-200/80 shadow-sm">
+            <div class="w-12 h-12 rounded-2xl bg-gold-light text-amber-600 flex items-center justify-center mb-5 font-extrabold text-xl">
+              ¥
+            </div>
+            <h3 class="text-xl font-bold text-indigoJapan-900">Moneda oficial: Yen japonés (JPY)</h3>
+            <p class="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed">
+              La moneda oficial es el <strong>Yen japonés (JPY)</strong>. Aunque las tarjetas funcionan en la mayoría de comercios y hoteles, es muy aconsejable llevar siempre efectivo para templos, mercados tradicionales y pequeños restaurantes locales.
+            </p>
+          </div>
+
+          <!-- Consejo 3: Transporte y Japan Rail Pass -->
+          <div class="bg-white rounded-3xl p-8 border border-slate-200/80 shadow-sm">
+            <div class="w-12 h-12 rounded-2xl bg-indigoJapan-50 text-indigoJapan-800 flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 17l-2 3m10-3l2 3M6 3h12a2 2 0 012 2v10a2 2 0 01-2 2H6a2 2 0 01-2-2V5a2 2 0 012-2zm0 8h12" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-indigoJapan-900">Transporte y Japan Rail Pass</h3>
+            <p class="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed">
+              La red ferroviaria japonesa destaca por su puntualidad y rapidez. Si planeas recorrer varias regiones en tren bala Shinkansen, evalúa adquirir el <strong>Japan Rail Pass</strong> antes de viajar para moverte de forma ilimitada en los trenes JR.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="bg-indigoJapan-900 text-slate-300 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 flex flex-col sm:flex-row items-center justify-between gap-6">
+      <div class="text-center sm:text-left">
+        <p class="font-bold text-white text-lg">Descubre Japón: Tradición y Vanguardia</p>
+        <p class="text-sm text-slate-400 mt-1">Versión 1 · Guía turística de presentación del destino</p>
+      </div>
+      <div class="flex flex-wrap justify-center gap-5 text-sm">
+        <a href="#presentacion" class="hover:text-amber-300 transition-colors">Destino</a>
+        <a href="#lugares" class="hover:text-amber-300 transition-colors">Lugares</a>
+        <a href="#gastronomia" class="hover:text-amber-300 transition-colors">Gastronomía</a>
+        <a href="#cultura" class="hover:text-amber-300 transition-colors">Cultura</a>
+        <a href="#practica" class="hover:text-amber-300 transition-colors">Info práctica</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script ligero para menú móvil -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const toggleBtn = document.getElementById('menu-toggle');
+      const mobileNav = document.getElementById('mobile-nav');
+      const mobileLinks = document.querySelectorAll('.mobile-link');
+
+      if (toggleBtn && mobileNav) {
+        toggleBtn.addEventListener('click', () => {
+          mobileNav.classList.toggle('hidden');
+        });
+        mobileLinks.forEach(link => {
+          link.addEventListener('click', () => {
+            mobileNav.classList.add('hidden');
+          });
+        });
+      }
+    });
+  </script>
+</body>
+</html>
